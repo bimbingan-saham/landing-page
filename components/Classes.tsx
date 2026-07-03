@@ -596,7 +596,7 @@ export default function Classes() {
                 margin: "0 auto",
               }}
             >
-              Kelas live untuk cari saham yang berpotensi naik ratusan persen — bareng aku dan investor lain.
+              Kelas live untuk cari saham yang berpotensi naik ratusan persen — bareng mentor dan investor lain.
             </p>
           </div>
 

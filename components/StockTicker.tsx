@@ -93,6 +93,13 @@ export default function StockTicker() {
           ))}
         </div>
       </div>
+
+      <p
+        className="text-center mt-6 px-5"
+        style={{ fontSize: "12px", color: "rgba(255,255,255,0.5)", fontStyle: "italic" }}
+      >
+        Kinerja masa lalu bukan jaminan hasil di masa depan.
+      </p>
     </section>
   );
 }
