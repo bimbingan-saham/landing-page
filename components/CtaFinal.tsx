@@ -29,9 +29,7 @@ export default function CtaFinal() {
 
         <ScrollReveal delay={3}>
           <a
-            href="https://wa.me/62"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#produk"
             className="inline-flex items-center gap-3 px-10 bg-white text-[#172A5B] font-bold text-base rounded-xl shadow-2xl shadow-black/30 hover:shadow-white/10 hover:-translate-y-1 transition-all duration-200"
             style={{ paddingTop: "1.125rem", paddingBottom: "1.125rem" }}
           >

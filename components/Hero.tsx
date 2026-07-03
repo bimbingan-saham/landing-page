@@ -39,9 +39,7 @@ export default function Hero() {
             <ScrollReveal delay={3}>
               <div className="flex flex-col sm:flex-row gap-3 mb-8">
                 <a
-                  href="https://wa.me/62"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#produk"
                   className="group inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#651818] hover:bg-[#7d2020] text-white font-semibold rounded-xl transition-all duration-200 shadow-lg shadow-[#651818]/40 hover:shadow-xl hover:shadow-[#651818]/50 hover:-translate-y-0.5 text-sm"
                 >
                   Mulai Belajar Sekarang
@@ -50,7 +48,7 @@ export default function Hero() {
                   </svg>
                 </a>
                 <a
-                  href="#kelas"
+                  href="#kurikulum"
                   className="inline-flex items-center justify-center gap-2 px-7 py-3.5 border-2 border-white/40 hover:border-white/70 text-white font-semibold rounded-xl transition-all duration-200 hover:bg-white/10 text-sm"
                 >
                   Lihat Kurikulum
@@ -73,6 +71,9 @@ export default function Hero() {
                   Metode Catalyst Analysis
                 </span>
               </div>
+              <p className="mt-3 text-sm font-medium text-[#D4A857]">
+                Mulai dari Rp 49.000 — sekali bayar, akses selamanya.
+              </p>
             </ScrollReveal>
           </div>
 

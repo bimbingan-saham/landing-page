@@ -11,6 +11,8 @@ import Guarantee from "@/components/Guarantee";
 import FAQ from "@/components/FAQ";
 import CtaFinal from "@/components/CtaFinal";
 import Footer from "@/components/Footer";
+import StickyMobileCta from "@/components/StickyMobileCta";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 
 export default function Home() {
   return (
@@ -28,6 +30,8 @@ export default function Home() {
       <FAQ />
       <CtaFinal />
       <Footer />
+      <StickyMobileCta />
+      <FloatingWhatsApp />
     </>
   );
 }

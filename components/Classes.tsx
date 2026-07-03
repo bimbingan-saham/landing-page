@@ -380,6 +380,17 @@ export default function Classes() {
                     Beli Part Ini →
                   </a>
                 </div>
+
+                <p
+                  style={{
+                    color: "rgba(255,255,255,0.45)",
+                    fontSize: "12px",
+                    margin: 0,
+                    marginTop: "-4px",
+                  }}
+                >
+                  ⚡ Akses instan ke email · Pembayaran aman via Mayar (PCI DSS)
+                </p>
               </div>
             );
           })}
@@ -527,6 +538,16 @@ export default function Classes() {
             >
               Ambil Bundling Sekarang →
             </a>
+            <p
+              style={{
+                color: "rgba(255,255,255,0.5)",
+                fontSize: "12px",
+                marginTop: "12px",
+                marginBottom: 0,
+              }}
+            >
+              ⚡ Akses instan ke email · Pembayaran aman via Mayar (PCI DSS)
+            </p>
           </div>
         </div>
 

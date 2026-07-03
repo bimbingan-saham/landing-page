@@ -47,9 +47,7 @@ export default function Guarantee() {
 
         <ScrollReveal delay={4}>
           <a
-            href="https://wa.me/62"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#produk"
             className="inline-flex items-center gap-2 px-8 py-4 bg-white text-[#651818] font-bold rounded-xl text-base shadow-xl shadow-black/20 hover:shadow-2xl hover:shadow-black/30 hover:-translate-y-0.5 transition-all duration-200"
           >
             Mulai Belajar Sekarang

@@ -11,7 +11,7 @@ const outcomes = [
 
 export default function LearningOutcomes() {
   return (
-    <section className="bg-transparent py-20 px-5">
+    <section id="kurikulum" className="bg-transparent py-20 px-5">
       <div className="max-w-6xl mx-auto">
         <ScrollReveal className="text-center mb-14">
           <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-4">

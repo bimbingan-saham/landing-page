@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import ScrollReveal from "./ScrollReveal";
 
-const faqs = [
+const faqs: { q: string; a: ReactNode }[] = [
   {
     q: "Saya pemula total dan tidak punya latar akuntansi — apakah cocok?",
     a: "Sangat cocok. Materi dirancang khusus untuk pemula. Kamu tidak perlu jadi akuntan — kita hanya pelajari bagian penting saja.",
@@ -26,7 +26,28 @@ const faqs = [
   },
   {
     q: "Bagaimana cara daftar dan bayar?",
-    a: "Klik tombol 'Mulai Belajar Sekarang', kamu akan diarahkan ke WhatsApp untuk proses pendaftaran dan pembayaran.",
+    a: "Klik tombol beli pada paket yang kamu pilih, kamu akan diarahkan ke halaman pembayaran Mayar yang aman dan tersertifikasi PCI DSS (standar keamanan yang sama dengan bank). Bisa bayar via QRIS, e-wallet (GoPay/OVO/DANA), virtual account bank, atau kartu kredit/debit. Setelah pembayaran berhasil, akses video langsung dikirim otomatis ke email kamu.",
+  },
+  {
+    q: "Setelah bayar, bagaimana cara akses videonya?",
+    a: "Akses dikirim otomatis ke email kamu segera setelah pembayaran berhasil — tidak perlu menunggu konfirmasi manual. Kalau tidak menemukan emailnya, cek folder spam/promotions, atau hubungi kami via WhatsApp.",
+  },
+  {
+    q: "Masih ragu atau ada pertanyaan sebelum beli?",
+    a: (
+      <>
+        Langsung chat kami di{" "}
+        <a
+          href="https://wa.me/6282210094018"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#D4A857] font-semibold underline hover:text-[#e0bc78]"
+        >
+          WhatsApp 0822-1009-4018
+        </a>{" "}
+        — dengan senang hati kami bantu jawab sebelum kamu memutuskan.
+      </>
+    ),
   },
 ];
 
