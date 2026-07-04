@@ -59,9 +59,9 @@ export default function KalkulatorPage() {
           <Image
             src="/images/Bimbingan Saham White Logo.png"
             alt="Bimbingan Saham"
-            width={160}
-            height={40}
-            style={{ height: "36px", width: "auto" }}
+            width={224}
+            height={64}
+            className="h-16 w-56 object-contain"
             priority
           />
           <span

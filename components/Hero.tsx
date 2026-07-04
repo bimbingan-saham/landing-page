@@ -87,6 +87,8 @@ export default function Hero() {
                   fill
                   className="object-cover object-top"
                   priority
+                  quality={75}
+                  sizes="(max-width: 768px) 100vw, 600px"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0F1E42] via-[#172A5B]/30 to-transparent" />
                 <div className="absolute inset-0 bg-gradient-to-r from-[#172A5B]/20 to-transparent" />
