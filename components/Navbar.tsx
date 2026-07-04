@@ -6,11 +6,13 @@ const desktopLinks = [
   { label: "Tentang", href: "#tentang" },
   { label: "Belajar Sekarang", href: "#produk" },
   { label: "FAQ", href: "#faq" },
+  { label: "Kalkulator", href: "/kalkulator" },
 ];
 
 const mobileDropdownLinks = [
   { label: "Tentang", href: "#tentang" },
   { label: "FAQ", href: "#faq" },
+  { label: "Kalkulator", href: "/kalkulator" },
   { label: "Gabung Grup Bimbingan", href: "https://discord.com/invite/yfHt2Y9Ccd", target: "_blank", rel: "noopener noreferrer" },
 ];
 

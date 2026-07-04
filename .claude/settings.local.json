@@ -30,7 +30,15 @@
       "Bash(grep -E '\\\\.\\(html|tsx|jsx|ts|js|json\\)$')",
       "Bash(sips *)",
       "Bash(convert --version)",
-      "Bash(xxd /Users/beryansyah/Desktop/bimbingan-saham/app/favicon.ico)"
+      "Bash(xxd /Users/beryansyah/Desktop/bimbingan-saham/app/favicon.ico)",
+      "Skill(run)",
+      "Bash(break)",
+      "Bash(chromium-cli --help)",
+      "Bash(npx --no-install playwright --version)",
+      "Read(//Users/beryansyah/Library/Caches/ms-playwright/**)",
+      "Bash(find / -maxdepth 4 -iname \"*chromium*\" -type d)",
+      "Bash(rm -f /Users/beryansyah/bimbingan-saham/verify-kalkulator.js /tmp/verify-kalkulator.js /tmp/kalk-*.png)",
+      "Bash(pkill -f \"npm run dev\")"
     ]
   }
 }
