@@ -92,7 +92,16 @@ export default function GroupPricing() {
   const [hoveredBtn, setHoveredBtn] = useState<string | null>(null);
 
   return (
-    <div id="grup-bimbingan" style={{ marginBottom: "80px" }}>
+    <div
+      id="grup-bimbingan"
+      style={{
+        marginBottom: "80px",
+        border: `2px solid ${GOLD}`,
+        borderRadius: "16px",
+        padding: "clamp(28px,5vw,48px)",
+        boxShadow: "0 0 20px rgba(212,168,87,0.2)",
+      }}
+    >
         <div className="text-center mb-14">
           <span
             style={{
@@ -108,11 +117,10 @@ export default function GroupPricing() {
           </span>
           <h2
             style={{
-              color: GOLD,
+              color: "#fff",
               fontSize: "clamp(26px,4vw,40px)",
               fontWeight: 700,
               margin: "0 0 20px",
-              textShadow: "0 0 24px rgba(212,168,87,0.35)",
             }}
           >
             Grup Bimbingan Eksklusif
