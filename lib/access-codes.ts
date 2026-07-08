@@ -30,4 +30,5 @@ export const ACCESS_CODES: string[] = [
   "BS-JK7G",
   "BS-NRWD",
   "BS-AMAK",
+  "THE-UNIV",
 ];

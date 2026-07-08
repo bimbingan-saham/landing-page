@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import GroupPricing from "./GroupPricing";
 
 const MAROON = "#651818";
 const GOLD = "#D4A857";
@@ -219,6 +220,9 @@ export default function Classes() {
             </a>
           </div>
         </div>
+
+        {/* ── 1.5 GRUP BIMBINGAN EKSKLUSIF (produk unggulan) ── */}
+        <GroupPricing />
 
         {/* ── 2. HEADING ── */}
         <div className="text-center mb-12">
