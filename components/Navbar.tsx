@@ -13,7 +13,7 @@ const mobileDropdownLinks = [
   { label: "Tentang", href: "#tentang" },
   { label: "FAQ", href: "#faq" },
   { label: "Kalkulator Saham", href: "/kalkulator" },
-  { label: "Gabung Grup Bimbingan", href: "https://discord.com/invite/yfHt2Y9Ccd", target: "_blank", rel: "noopener noreferrer" },
+  { label: "Gabung Grup Bimbingan", href: "https://bimbingan-saham.myr.id/m/bimbingan-saham-grup-bimbingan-eksklusif", target: "_blank", rel: "noopener noreferrer" },
 ];
 
 export default function Navbar() {
@@ -87,7 +87,7 @@ export default function Navbar() {
         {/* Desktop CTA */}
         <div className="hidden md:flex items-center gap-3">
           <a
-            href="https://discord.com/invite/yfHt2Y9Ccd"
+            href="https://bimbingan-saham.myr.id/m/bimbingan-saham-grup-bimbingan-eksklusif"
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2.5 bg-[#651818] hover:bg-[#7d2020] text-white text-sm font-semibold rounded-lg transition-all duration-200 shadow-md hover:shadow-lg hover:shadow-[#651818]/30 hover:-translate-y-0.5"

@@ -116,6 +116,16 @@ export default function GroupPricing() {
           >
             Grup Bimbingan Eksklusif
           </h2>
+          <span
+            style={{
+              display: "block",
+              width: "64px",
+              height: "3px",
+              background: GOLD,
+              borderRadius: "2px",
+              margin: "0 auto 20px",
+            }}
+          />
           <p
             style={{
               color: "rgba(255,255,255,0.65)",
@@ -124,7 +134,7 @@ export default function GroupPricing() {
               margin: "0 auto",
             }}
           >
-            Gabung komunitas member dan dibimbing langsung tiap minggu — pilih
+            Gabung komunitas member dan dibimbing langsung tiap minggu. Pilih
             durasi yang paling cocok buat kamu.
           </p>
         </div>
