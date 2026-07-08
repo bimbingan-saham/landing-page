@@ -108,24 +108,15 @@ export default function GroupPricing() {
           </span>
           <h2
             style={{
-              color: "#fff",
+              color: GOLD,
               fontSize: "clamp(26px,4vw,40px)",
               fontWeight: 700,
-              margin: "0 0 12px",
+              margin: "0 0 20px",
+              textShadow: "0 0 24px rgba(212,168,87,0.35)",
             }}
           >
             Grup Bimbingan Eksklusif
           </h2>
-          <span
-            style={{
-              display: "block",
-              width: "64px",
-              height: "3px",
-              background: GOLD,
-              borderRadius: "2px",
-              margin: "0 auto 20px",
-            }}
-          />
           <p
             style={{
               color: "rgba(255,255,255,0.65)",
