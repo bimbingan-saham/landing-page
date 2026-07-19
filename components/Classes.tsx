@@ -221,6 +221,9 @@ export default function Classes() {
           </div>
         </div>
 
+        {/* ── 1.5 GRUP BIMBINGAN EKSKLUSIF (produk unggulan) ── */}
+        <GroupPricing />
+
         {/* ── 2. HEADING ── */}
         <div className="text-center mb-12">
           <span
@@ -551,9 +554,6 @@ export default function Classes() {
             </p>
           </div>
         </div>
-
-        {/* ── 4.5 GRUP BIMBINGAN EKSKLUSIF (produk unggulan) ── */}
-        <GroupPricing />
 
         {/* ── 5. KELAS INTENSIF ── */}
         <div

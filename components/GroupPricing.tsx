@@ -7,15 +7,17 @@ const GOLD = "#D4A857";
 const CTA_URL =
   "https://bimbingan-saham.myr.id/m/bimbingan-saham-grup-bimbingan-eksklusif";
 
+type Benefit = string | { text: string; emphasis: true };
+
 type Tier = {
   id: string;
   name: string;
   price: string;
-  unit: string;
+  duration: string;
   oldPrice?: string;
   badge?: string;
   highlight?: boolean;
-  benefits: string[];
+  benefits: Benefit[];
 };
 
 const tiers: Tier[] = [
@@ -23,7 +25,7 @@ const tiers: Tier[] = [
     id: "bulanan",
     name: "Bulanan",
     price: "Rp 99.000",
-    unit: "/bulan",
+    duration: "per bulan",
     benefits: [
       "Akses Discord eksklusif member",
       "Diskusi dan tanya jawab langsung dibimbing dosen praktisi",
@@ -36,35 +38,41 @@ const tiers: Tier[] = [
     id: "3-bulan",
     name: "3 Bulan",
     price: "Rp 249.000",
-    unit: "/3 bulan",
+    duration: "untuk 3 bulan",
     oldPrice: "Rp 297.000",
     badge: "Paling Populer",
     highlight: true,
     benefits: [
+      {
+        text: "Semua video materi course (13 video, dari nol sampai bisa analisis sendiri)",
+        emphasis: true,
+      },
       "Akses Discord eksklusif member",
       "Diskusi dan tanya jawab langsung dibimbing dosen praktisi",
       "Live bimbingan setiap hari Minggu",
       "Rekaman sesi bisa ditonton ulang",
       "Bedah saham sesuai request member",
       "Setara Rp 83.000 per bulan, lebih hemat",
-      "Prioritas jawaban pertanyaan di Discord",
     ],
   },
   {
     id: "tahunan",
     name: "Tahunan",
     price: "Rp 799.000",
-    unit: "/tahun",
+    duration: "untuk 1 tahun",
     oldPrice: "Rp 1.188.000",
     badge: "Best Value",
     benefits: [
+      {
+        text: "Semua video materi course (13 video, dari nol sampai bisa analisis sendiri)",
+        emphasis: true,
+      },
       "Akses Discord eksklusif member",
       "Diskusi dan tanya jawab langsung dibimbing dosen praktisi",
       "Live bimbingan setiap hari Minggu",
       "Rekaman sesi bisa ditonton ulang",
       "Bedah saham sesuai request member",
       "Setara Rp 66.000 per bulan, paling hemat",
-      "Prioritas jawaban pertanyaan di Discord",
       "Bonus akses arsip seluruh rekaman sesi lama",
     ],
   },
@@ -214,21 +222,23 @@ export default function GroupPricing() {
                     style={{
                       color: "#fff",
                       fontWeight: 700,
-                      fontSize: "clamp(30px,4vw,38px)",
+                      fontSize: "clamp(28px,4vw,38px)",
                       lineHeight: 1.15,
+                      whiteSpace: "nowrap",
                     }}
                   >
                     {tier.price}
-                    <span
-                      style={{
-                        color: "rgba(255,255,255,0.55)",
-                        fontWeight: 600,
-                        fontSize: "14px",
-                        marginLeft: "4px",
-                      }}
-                    >
-                      {tier.unit}
-                    </span>
+                  </div>
+                  <div
+                    style={{
+                      color: "rgba(255,255,255,0.55)",
+                      fontWeight: 600,
+                      fontSize: "13px",
+                      marginTop: "4px",
+                      whiteSpace: "nowrap",
+                    }}
+                  >
+                    {tier.duration}
                   </div>
                 </div>
 
@@ -243,23 +253,28 @@ export default function GroupPricing() {
                     flex: 1,
                   }}
                 >
-                  {tier.benefits.map((b, i) => (
-                    <li
-                      key={i}
-                      style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}
-                    >
-                      <CheckIcon color={GOLD} />
-                      <span
-                        style={{
-                          color: "rgba(255,255,255,0.85)",
-                          fontSize: "14px",
-                          lineHeight: "1.55",
-                        }}
+                  {tier.benefits.map((b, i) => {
+                    const isEmphasis = typeof b !== "string" && b.emphasis;
+                    const text = typeof b === "string" ? b : b.text;
+                    return (
+                      <li
+                        key={i}
+                        style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}
                       >
-                        {b}
-                      </span>
-                    </li>
-                  ))}
+                        <CheckIcon color={GOLD} />
+                        <span
+                          style={{
+                            color: isEmphasis ? GOLD : "rgba(255,255,255,0.85)",
+                            fontWeight: isEmphasis ? 700 : 400,
+                            fontSize: "14px",
+                            lineHeight: "1.55",
+                          }}
+                        >
+                          {text}
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ul>
 
                 <a
