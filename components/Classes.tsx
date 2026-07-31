@@ -120,21 +120,30 @@ function IconKey() {
   );
 }
 
+function IconPlay() {
+  return (
+    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" style={{ flexShrink: 0 }}>
+      <circle cx="20" cy="20" r="20" fill={GOLD} />
+      <path d="M16 12.5l13 7.5-13 7.5v-15z" fill="#172A5B" />
+    </svg>
+  );
+}
+
 const freeClassFeatures = [
   {
-    Icon: IconCamera,
-    title: "Live Zoom Interaktif",
-    sub: "Tanya jawab langsung, bukan video rekaman",
+    Icon: IconKey,
+    title: "Dibimbing Dosen Praktisi",
+    sub: "Bukan sekadar teori, langsung dari dosen yang praktik di pasar saham",
   },
   {
     Icon: IconSearch,
     title: "Mulai dari Nol",
-    sub: "Nggak perlu background apapun, dibimbing dari dasar",
+    sub: "Nggak perlu background apapun, semua dijelaskan dari dasar",
   },
   {
-    Icon: IconKey,
-    title: "Langsung Praktik",
-    sub: "Belajar langsung dari contoh saham nyata",
+    Icon: IconCamera,
+    title: "Live & Interaktif",
+    sub: "Bisa tanya jawab langsung, bukan video rekaman satu arah",
   },
 ];
 
@@ -144,6 +153,7 @@ export default function Classes() {
   const [hoveredPart, setHoveredPart] = useState<HoveredPart>(null);
   const [hoveredBundleBtn, setHoveredBundleBtn] = useState(false);
   const [hoveredFreeBtn, setHoveredFreeBtn] = useState(false);
+  const [hoveredFreeCard, setHoveredFreeCard] = useState(false);
   const [hoveredFreeClassBtn, setHoveredFreeClassBtn] = useState(false);
   const [hoveredPartBtn, setHoveredPartBtn] = useState<HoveredPart>(null);
 
@@ -197,7 +207,7 @@ export default function Classes() {
                 margin: "0 auto",
               }}
             >
-              Ikuti kelas live Zoom bareng mentor dan calon investor lain. Cocok buat kamu yang benar-benar baru mulai dan mau paham dasar investasi saham dari nol.
+              Belajar langsung dibimbing dosen Ekonomi & Akuntansi lewat Zoom. Dari yang belum tahu apa-apa sampai paham cara kerja saham dan mulai berani ambil keputusan sendiri. Tanpa biaya, tanpa jargon ribet.
             </p>
           </div>
 
@@ -282,44 +292,60 @@ export default function Classes() {
 
         {/* ── 1. FREE CLASS ── */}
         <div
+          onMouseEnter={() => setHoveredFreeCard(true)}
+          onMouseLeave={() => setHoveredFreeCard(false)}
           className="flex flex-col md:flex-row md:items-center gap-6"
           style={{
-            background: "rgba(255,255,255,0.05)",
-            border: `2px solid ${GOLD}`,
+            background: "rgba(212,168,87,0.05)",
+            border: `1.5px solid ${GOLD}`,
             borderRadius: "16px",
             padding: "28px 36px",
             marginBottom: "72px",
+            transition: "all 0.3s ease",
+            transform: hoveredFreeCard ? "translateY(-3px)" : "translateY(0)",
+            boxShadow: hoveredFreeCard
+              ? "0 12px 32px rgba(212,168,87,0.25)"
+              : "0 0 0 rgba(212,168,87,0)",
           }}
         >
           <div style={{ flex: 1 }}>
             <span
               style={{
-                background: "rgba(212,168,87,0.15)",
-                color: GOLD,
-                border: `1px solid ${GOLD}`,
+                background: GOLD,
+                color: "#172A5B",
                 borderRadius: "20px",
-                fontSize: "12px",
-                fontWeight: 700,
-                letterSpacing: "0.08em",
-                padding: "4px 12px",
+                fontSize: "13px",
+                fontWeight: 800,
+                letterSpacing: "0.06em",
+                padding: "6px 16px",
                 display: "inline-block",
-                marginBottom: "12px",
+                marginBottom: "14px",
               }}
             >
               GRATIS
             </span>
-            <h3
+            <div
               style={{
-                color: "#fff",
-                fontSize: "clamp(17px,2.2vw,21px)",
-                fontWeight: 700,
+                display: "flex",
+                alignItems: "center",
+                gap: "12px",
                 marginBottom: "6px",
               }}
             >
-              Video Course Gratis: Kenapa Orang Bisa Kaya dari Saham?
-            </h3>
+              <IconPlay />
+              <h3
+                style={{
+                  color: "#fff",
+                  fontSize: "clamp(17px,2.2vw,21px)",
+                  fontWeight: 700,
+                  margin: 0,
+                }}
+              >
+                Intip Dulu: Kenapa Orang Bisa Kaya dari Saham?
+              </h3>
+            </div>
             <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "14px", margin: 0 }}>
-              Cuplikan 10 menit dari materi video course. Kenalan dengan cara baca saham sebelum kamu mulai belajar serius.
+              Cuplikan gratis 10 menit dari video course lengkap. Rasakan cara belajar kami sebelum kamu ambil kelas berbayar. Gratis, langsung bisa ditonton.
             </p>
           </div>
 
