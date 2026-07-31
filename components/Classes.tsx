@@ -120,7 +120,7 @@ function IconKey() {
   );
 }
 
-const intensiveFeatures = [
+const freeClassFeatures = [
   {
     Icon: IconCamera,
     title: "Live Zoom Interaktif",
@@ -128,13 +128,13 @@ const intensiveFeatures = [
   },
   {
     Icon: IconSearch,
-    title: "Bongkar Emiten Real-time",
-    sub: "Analisis saham aktual bareng peserta",
+    title: "Mulai dari Nol",
+    sub: "Nggak perlu background apapun, dibimbing dari dasar",
   },
   {
     Icon: IconKey,
-    title: "Framework Lengkap",
-    sub: "Metode Catalyst Analysis utuh dari A-Z",
+    title: "Langsung Praktik",
+    sub: "Belajar langsung dari contoh saham nyata",
   },
 ];
 
@@ -144,12 +144,141 @@ export default function Classes() {
   const [hoveredPart, setHoveredPart] = useState<HoveredPart>(null);
   const [hoveredBundleBtn, setHoveredBundleBtn] = useState(false);
   const [hoveredFreeBtn, setHoveredFreeBtn] = useState(false);
-  const [hoveredWaitBtn, setHoveredWaitBtn] = useState(false);
+  const [hoveredFreeClassBtn, setHoveredFreeClassBtn] = useState(false);
   const [hoveredPartBtn, setHoveredPartBtn] = useState<HoveredPart>(null);
 
   return (
     <section id="produk" className="relative py-20">
       <div className="mx-auto px-6" style={{ maxWidth: "1200px" }}>
+
+        {/* ── 0. KELAS GRATIS LIVE ZOOM ── */}
+        <div
+          style={{
+            background: "rgba(212,168,87,0.06)",
+            border: `2px solid ${GOLD}`,
+            borderRadius: "20px",
+            padding: "clamp(32px,5vw,52px)",
+            marginBottom: "48px",
+            boxShadow: "0 0 30px rgba(212,168,87,0.15)",
+          }}
+        >
+          <div className="text-center mb-10">
+            <span
+              style={{
+                background: "rgba(212,168,87,0.15)",
+                color: GOLD,
+                border: `1px solid ${GOLD}`,
+                padding: "5px 16px",
+                borderRadius: "20px",
+                fontSize: "12px",
+                fontWeight: 700,
+                letterSpacing: "0.1em",
+                display: "inline-block",
+                marginBottom: "20px",
+              }}
+            >
+              GRATIS · LIVE ZOOM
+            </span>
+            <h2
+              style={{
+                color: "#fff",
+                fontSize: "clamp(28px,4vw,42px)",
+                fontWeight: 700,
+                marginBottom: "12px",
+              }}
+            >
+              Kelas Gratis: Belajar Investasi Saham dari Nol
+            </h2>
+            <p
+              style={{
+                color: "rgba(255,255,255,0.75)",
+                fontSize: "16px",
+                maxWidth: "560px",
+                margin: "0 auto",
+              }}
+            >
+              Ikuti kelas live Zoom bareng mentor dan calon investor lain. Cocok buat kamu yang benar-benar baru mulai dan mau paham dasar investasi saham dari nol.
+            </p>
+          </div>
+
+          {/* Mini cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+            {freeClassFeatures.map(({ Icon, title, sub }, i) => (
+              <div
+                key={i}
+                style={{
+                  background: "rgba(255,255,255,0.08)",
+                  borderRadius: "12px",
+                  padding: "24px 20px",
+                  textAlign: "center",
+                }}
+              >
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "center",
+                    marginBottom: "12px",
+                  }}
+                >
+                  <Icon />
+                </div>
+                <p
+                  style={{ color: "#fff", fontWeight: 600, fontSize: "14px", marginBottom: "6px" }}
+                >
+                  {title}
+                </p>
+                <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "13px", margin: 0 }}>
+                  {sub}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* Status */}
+          <div className="text-center mb-8">
+            <span
+              style={{
+                background: "rgba(212,168,87,0.12)",
+                color: GOLD,
+                border: `1px solid ${GOLD}`,
+                padding: "6px 20px",
+                borderRadius: "20px",
+                fontSize: "13px",
+                fontWeight: 600,
+                display: "inline-block",
+              }}
+            >
+              Jadwal Batch Berikutnya: Coming Soon
+            </span>
+          </div>
+
+          {/* CTA */}
+          <div style={{ maxWidth: "480px", margin: "0 auto", textAlign: "center" }}>
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              onMouseEnter={() => setHoveredFreeClassBtn(true)}
+              onMouseLeave={() => setHoveredFreeClassBtn(false)}
+              style={{
+                display: "inline-block",
+                background: hoveredFreeClassBtn ? GOLD : "transparent",
+                border: `2px solid ${GOLD}`,
+                color: hoveredFreeClassBtn ? "#1a0800" : GOLD,
+                borderRadius: "8px",
+                padding: "12px 28px",
+                fontWeight: 600,
+                fontSize: "15px",
+                cursor: "pointer",
+                transition: "all 0.3s ease",
+                textDecoration: "none",
+                whiteSpace: "nowrap",
+              }}
+            >
+              Daftar Kelas Gratis
+            </a>
+          </div>
+        </div>
 
         {/* ── 1. FREE CLASS ── */}
         <div
@@ -187,10 +316,10 @@ export default function Classes() {
                 marginBottom: "6px",
               }}
             >
-              Kenapa Orang Bisa Kaya dari Saham?
+              Video Course Gratis: Kenapa Orang Bisa Kaya dari Saham?
             </h3>
             <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "14px", margin: 0 }}>
-              Video preview 10 menit — kenalan dengan dunia saham sebelum mulai belajar.
+              Cuplikan 10 menit dari materi video course. Kenalan dengan cara baca saham sebelum kamu mulai belajar serius.
             </p>
           </div>
 
@@ -552,142 +681,6 @@ export default function Classes() {
             >
               ⚡ Akses instan ke email · Pembayaran aman via Mayar (PCI DSS)
             </p>
-          </div>
-        </div>
-
-        {/* ── 5. KELAS INTENSIF ── */}
-        <div
-          style={{
-            background: "linear-gradient(135deg, #3D0F0F 0%, #651818 100%)",
-            border: `1px solid ${GOLD}`,
-            borderRadius: "20px",
-            padding: "clamp(32px,5vw,52px)",
-            marginBottom: "48px",
-          }}
-        >
-          <div className="text-center mb-10">
-            <span
-              style={{
-                background: "rgba(212,168,87,0.15)",
-                color: GOLD,
-                border: `1px solid ${GOLD}`,
-                padding: "5px 16px",
-                borderRadius: "20px",
-                fontSize: "12px",
-                fontWeight: 700,
-                letterSpacing: "0.1em",
-                display: "inline-block",
-                marginBottom: "20px",
-              }}
-            >
-              PREMIUM · LIVE ZOOM
-            </span>
-            <h2
-              style={{
-                color: "#fff",
-                fontSize: "clamp(28px,4vw,42px)",
-                fontWeight: 700,
-                marginBottom: "12px",
-              }}
-            >
-              Catalyst Analysis
-            </h2>
-            <p
-              style={{
-                color: "rgba(255,255,255,0.75)",
-                fontSize: "16px",
-                maxWidth: "560px",
-                margin: "0 auto",
-              }}
-            >
-              Kelas live untuk cari saham yang berpotensi naik ratusan persen — bareng mentor dan investor lain.
-            </p>
-          </div>
-
-          {/* Mini cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
-            {intensiveFeatures.map(({ Icon, title, sub }, i) => (
-              <div
-                key={i}
-                style={{
-                  background: "rgba(255,255,255,0.08)",
-                  borderRadius: "12px",
-                  padding: "24px 20px",
-                  textAlign: "center",
-                }}
-              >
-                <div
-                  style={{
-                    display: "flex",
-                    justifyContent: "center",
-                    marginBottom: "12px",
-                  }}
-                >
-                  <Icon />
-                </div>
-                <p
-                  style={{ color: "#fff", fontWeight: 600, fontSize: "14px", marginBottom: "6px" }}
-                >
-                  {title}
-                </p>
-                <p style={{ color: "rgba(255,255,255,0.6)", fontSize: "13px", margin: 0 }}>
-                  {sub}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          {/* Harga & status */}
-          <div className="text-center mb-8">
-            <p
-              style={{
-                color: GOLD,
-                fontSize: "clamp(18px,2.5vw,24px)",
-                fontWeight: 700,
-                marginBottom: "12px",
-              }}
-            >
-              Rp 500.000 – Rp 1.000.000 per batch
-            </p>
-            <span
-              style={{
-                background: "rgba(212,168,87,0.12)",
-                color: GOLD,
-                border: `1px solid ${GOLD}`,
-                padding: "6px 20px",
-                borderRadius: "20px",
-                fontSize: "13px",
-                fontWeight: 600,
-                display: "inline-block",
-              }}
-            >
-              Batch Berikutnya: Coming Soon
-            </span>
-          </div>
-
-          {/* Waitlist CTA */}
-          <div style={{ maxWidth: "480px", margin: "0 auto", textAlign: "center" }}>
-            <a
-              href="#"
-              onMouseEnter={() => setHoveredWaitBtn(true)}
-              onMouseLeave={() => setHoveredWaitBtn(false)}
-              style={{
-                display: "inline-block",
-                background: hoveredWaitBtn ? GOLD : "transparent",
-                border: `2px solid ${GOLD}`,
-                color: hoveredWaitBtn ? "#1a0800" : GOLD,
-                borderRadius: "8px",
-                padding: "12px 28px",
-                fontWeight: 600,
-                fontSize: "15px",
-                cursor: "pointer",
-                transition: "all 0.3s ease",
-                textDecoration: "none",
-                whiteSpace: "nowrap",
-              }}
-            >
-              Daftar Waiting List
-            </a>
           </div>
         </div>
 
