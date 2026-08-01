@@ -265,7 +265,7 @@ export default function Classes() {
           {/* CTA */}
           <div style={{ maxWidth: "480px", margin: "0 auto", textAlign: "center" }}>
             <a
-              href="#"
+              href="https://bimbingan-saham.myr.id/pl/kelas-gratis-bimbingan-saham-belajar-investasi-dari-nol"
               target="_blank"
               rel="noopener noreferrer"
               onMouseEnter={() => setHoveredFreeClassBtn(true)}
