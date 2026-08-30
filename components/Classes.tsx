@@ -247,18 +247,26 @@ export default function Classes() {
           {/* Status */}
           <div className="text-center mb-8">
             <span
+              className="text-[12px] sm:text-[13px]"
               style={{
                 background: "rgba(212,168,87,0.12)",
                 color: GOLD,
                 border: `1px solid ${GOLD}`,
                 padding: "6px 20px",
                 borderRadius: "20px",
-                fontSize: "13px",
                 fontWeight: 600,
                 display: "inline-block",
+                lineHeight: 1.4,
               }}
             >
-              Jadwal Batch Berikutnya: Coming Soon
+              <span className="block sm:hidden">
+                Jadwal Batch Berikutnya:
+                <br />
+                Minggu, 13 September 2026
+              </span>
+              <span className="hidden sm:inline">
+                Jadwal Batch Berikutnya: Minggu, 13 September 2026
+              </span>
             </span>
           </div>
 
