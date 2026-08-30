@@ -3,6 +3,12 @@
 import { useState } from "react";
 import GroupPricing from "./GroupPricing";
 
+declare global {
+  interface Window {
+    fbq?: (...args: unknown[]) => void;
+  }
+}
+
 const MAROON = "#651818";
 const GOLD = "#D4A857";
 
@@ -276,6 +282,11 @@ export default function Classes() {
               href="https://bimbingan-saham.myr.id/pl/kelas-gratis-bimbingan-saham-belajar-investasi-dari-nol"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => {
+                if (typeof window !== "undefined" && window.fbq) {
+                  window.fbq("track", "Lead");
+                }
+              }}
               onMouseEnter={() => setHoveredFreeClassBtn(true)}
               onMouseLeave={() => setHoveredFreeClassBtn(false)}
               style={{
