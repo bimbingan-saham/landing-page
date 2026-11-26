@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import Sertifikasi from "@/components/Sertifikasi";
 import StockTicker from "@/components/StockTicker";
 import PainPoint from "@/components/PainPoint";
 import InsiderNews from "@/components/InsiderNews";
@@ -19,6 +20,7 @@ export default function Home() {
     <>
       <Navbar />
       <Hero />
+      <Sertifikasi />
       <StockTicker />
       <PainPoint />
       <InsiderNews />

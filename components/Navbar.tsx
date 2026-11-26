@@ -5,12 +5,14 @@ import { useEffect, useRef, useState } from "react";
 const desktopLinks = [
   { label: "Tentang", href: "#tentang" },
   { label: "Belajar Sekarang", href: "#produk" },
+  { label: "Sertifikasi", href: "/#sertifikasi" },
   { label: "FAQ", href: "#faq" },
   { label: "Kalkulator Saham", href: "/kalkulator" },
 ];
 
 const mobileDropdownLinks = [
   { label: "Tentang", href: "#tentang" },
+  { label: "Sertifikasi", href: "/#sertifikasi" },
   { label: "FAQ", href: "#faq" },
   { label: "Kalkulator Saham", href: "/kalkulator" },
   { label: "Gabung Grup Bimbingan", href: "https://bimbingan-saham.myr.id/m/bimbingan-saham-grup-bimbingan-eksklusif", target: "_blank", rel: "noopener noreferrer" },
